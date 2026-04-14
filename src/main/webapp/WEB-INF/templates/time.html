@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Current Time</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        .time-box { display: inline-block; padding: 20px; border: 2px solid #333; border-radius: 10px; }
+    </style>
+</head>
+<body>
+<div class="time-box">
+    <h2>Поточний час:</h2>
+    <h1 th:text="${time}">Час завантажується...</h1>
+</div>
+</body>
+</html>
